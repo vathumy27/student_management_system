@@ -1,6 +1,6 @@
 from flask import Blueprint
 
-from app.controllers import lecturer_controller as ctrl
+from app.controllers import lectures_controller as ctrl
 
 lecturer_bp = Blueprint("lecturers", __name__, url_prefix="/api/lecturers")
 
